@@ -7,10 +7,6 @@ Please take a minute to review the details of our privacy practices below.
 - This app does not collect or store or share any personal information.
 - This app does not store or share your location.
 
-**Collection and Use of Non-Personal Information**
-
-We may collect non-personal information, such as data that does not allow direct association with any specific individual. Non-personal data is collected, used, transferred, and disclosed for a number of purposes. These purposes include the use of cookies and other technologies that give us a better understanding of our users' needs. We use information collected from cookies to improve users' experience and the overall quality of our services.
-
 **Collection and Use of Personal Information**
 
 No personal information will be collected when you are using this app.
