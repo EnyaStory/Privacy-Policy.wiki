@@ -14,8 +14,11 @@ We may use personal information submitted by you only for the following purposes
 In the following circumstances, we may disclose your personal information according to your wish or regulations by law:
 
 (1) Your prior permission;
+
 (2) By the applicable law within or outside your country of residence, legal process, litigation requests;
+
 (3) By requests from public and governmental authorities;
+
 (4) To protect our legal rights and interests.
 
 **Collection and Use of Personal Information**
