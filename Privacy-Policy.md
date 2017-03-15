@@ -31,11 +31,11 @@ Our Privacy Policy may change occasionally. We will not reduce your rights under
 
 **About our permissions**
 
--Livewallpaper
+- Livewallpaper
 
 READ_PHONE_STATE : Phone call coming, the music plyer will stop play songs.
 
--Ringtone Maker
+- Ringtone Maker
 
 READ_CONTACTS : Set the new ringtone for contacts.
 
