@@ -12,6 +12,7 @@ Please take a minute to review the details of our privacy practices below.
 We do not collect, store or use any personal information while you visit, download or upgrade our applications.
 We may use personal information submitted by you only for the following purposes: help us develop, deliver, and improve our products and services and supply higher quality service; manage online surveys and other activities you've participated in.
 In the following circumstances, we may disclose your personal information according to your wish or regulations by law:
+
 (1) Your prior permission;
 (2) By the applicable law within or outside your country of residence, legal process, litigation requests;
 (3) By requests from public and governmental authorities;
