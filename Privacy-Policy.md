@@ -31,8 +31,12 @@ Our Privacy Policy may change occasionally. We will not reduce your rights under
 
 **About our permissions**
 
+-Livewallpaper
 READ_PHONE_STATE : Phone call coming, the music plyer will stop play songs.
 
-Contact Us
+-Ringtone Maker
+READ_CONTACTS : Set the new ringtone for contacts.
+
+**Contact Us**
 
 If you have any questions regarding privacy while using the Apps, please contact us via email at enyaminji@gmail.com
