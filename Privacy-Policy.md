@@ -21,7 +21,6 @@ In the following circumstances, we may disclose your personal information accord
 
 (4) To protect our legal rights and interests.
 
-**Collection and Use of Personal Information**
 
 **Non- Personal Information**
 
@@ -29,6 +28,7 @@ We may collect and use non-personal information in the following circumstances. 
 If non-personal information is combined with personal information, we treat the combined information as personal information for the purposes of this Privacy Policy.
 Ad identifiers are non-permanent, non-personal, device identifiers such as the Android advertising ID and/or Apple ID for advertising, or IDFA. When we advertise our applications on mobile devices, we may use your devices advertising identifier and other information associated with it, which we may hold ourselves or may be provided to us by our advertising network partners, to help us to deliver ads that relate to your interests and to improve and measure the effectiveness of ad campaigns. You can choose to prevent your devices ad identifier being used for interest based advertising, or you can reset your devices ad identifier, by changing the settings of your device. Settings vary from device to device but if you are using an Apple device with iOS 7 you can find the ad identifier settings under Settings>Privacy>Advertising, and if you are using a Google Android device running Android 2.3 or later you can find the ad identifier settings under Settings>Google>Ads.
 
+**Collection and Use of Personal Information**
 No personal information will be collected when you are using this app.
 
 When you use our email support services, we collect your correspondence in order to build up a public knowledge base, which will be available to all users of the site. Your correspondence will most likely not be used verbatim, but paraphrased in an FAQ format. We use the information collected through this app product: (I) to communicate with you; (II) to process your requests and transactions; (III) to improve the app; (IV) to customize the services and/or products we provide to you; (V) to assist with our product and service development; (VI) to perform marketing analysis; and (VII) for other purposes related to our business.
