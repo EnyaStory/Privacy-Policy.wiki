@@ -38,7 +38,7 @@ Our Privacy Policy may change occasionally. We will not reduce your rights under
 - Ringtone Maker
 
   READ_CONTACTS : Set the new ringtone for contacts.
-
+  RECORD_AUDIO : Set the new ringtone for contacts.
 **Contact Us**
 
 If you have any questions regarding privacy while using the Apps, please contact us via email at enyaminji@gmail.com
