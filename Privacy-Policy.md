@@ -5,7 +5,7 @@ Please take a minute to review the details of our privacy practices below.
 **Normal operation**
 
 - This app does not collect or store or share any personal information.
-- This app does not store or share your location.
+- This app does not collect or store or share your location.
 
 **Personal Information**
 
