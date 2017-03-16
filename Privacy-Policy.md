@@ -57,18 +57,6 @@ We regularly review our own compliance with our Privacy Policy. If you submit a 
 
 Our Privacy Policy may change occasionally. We will not reduce your rights under this Privacy Policy without providing explicit, advance notice. We will post any privacy policy changes on this page and, in the event of significant changes, we will provide a more prominent notice (such as an email notification).
 
-**About our permissions**
-
-- Livewallpaper
-
-  READ_PHONE_STATE : Phone call coming, the music plyer will stop play songs.
-
-- Ringtone Maker
-
-  READ_CONTACTS : Set the new ringtone for contacts.
-
-  RECORD_AUDIO : Set the new ringtone for contacts.
-
 **Contact Us**
 
 If you have any questions regarding privacy while using the Apps, please contact us via email at enyaminji@gmail.com
